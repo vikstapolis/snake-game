@@ -29,7 +29,7 @@ The snake moves continuously between grid cells in quarter-cell increments. Dire
 
 ### Game state
 
-The world state keeps track of the snake, food, current direction, queued turn and whether the game is still running. Each update advances the snake and handles food collection and collisions.
+The world state keeps track of the snake, apples, score, queued turn, and whether the game is still running. Each update advances the snake and handles food collection and collisions.
 
 Food positions are generated using a random-number generator stored as part of the world state.
 
